@@ -1,6 +1,6 @@
 # 同梱ソフトウェア / Third-party software
 
-Edirantor.exe には、次のソフトウェアが入っています。
+Coolips には、次のソフトウェアが入っています。
 
 ## FFmpeg（ffmpeg / ffprobe）
 
@@ -10,7 +10,7 @@ Edirantor.exe には、次のソフトウェアが入っています。
 - 同梱しているビルド: <https://github.com/eugeneware/ffmpeg-static/releases/tag/b6.1.1>
 - ライセンス全文: <https://www.gnu.org/licenses/gpl-3.0.html>
 
-FFmpeg は別の実行ファイルとして呼び出しており、Edirantor 本体とは別のプログラムです。
+FFmpeg は別の実行ファイルとして呼び出しており、Coolips 本体とは別のプログラムです。
 
 ## Electron / Chromium
 
